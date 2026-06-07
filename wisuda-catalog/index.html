@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Katalog digital merchandise Wisuda PKN STAN 2026." />
+  <title>Wisuda PKN STAN 2026 Merchandise</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Lewati ke katalog</a>
+
+  <header class="topbar" aria-label="Navigasi utama">
+    <div class="brand-block">
+      <a class="brand" href="#top" aria-label="Kembali ke beranda">Wisuda PKN STAN 2026</a>
+      <span>Official Merchandise Catalog</span>
+    </div>
+    <button class="icon-btn cart-open-btn" type="button" aria-label="Buka keranjang">
+      <span aria-hidden="true">🛍️</span>
+      <strong id="topCartCount">0</strong>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero section-pad" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Official Catalog Prototype</p>
+        <h1 id="hero-title">Kenangan Wisuda, Dibawa Pulang.</h1>
+        <p class="hero-subtitle">Katalog resmi merchandise Wisuda PKN STAN 2026 untuk wisudawan, keluarga, dan mahasiswa.</p>
+        <div class="hero-actions" aria-label="Aksi utama">
+          <a class="btn btn-primary" href="#catalog">Lihat Katalog</a>
+          <a class="btn btn-outline" href="#order-flow">Cara Order</a>
+        </div>
+        <div class="badge-row" aria-label="Label katalog">
+          <span>Official Merch</span>
+          <span>Pre-Order</span>
+          <span>Limited 2026</span>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Visual katalog produk">
+        <img src="assets/hero-catalog.png" alt="Cover katalog merchandise Wisuda PKN STAN 2026" />
+      </div>
+    </section>
+
+    <section class="section-pad po-banner" aria-labelledby="po-title">
+      <div>
+        <p class="eyebrow light">Informasi Pre-Order</p>
+        <h2 id="po-title">Open Pre-Order Batch 1</h2>
+        <p class="po-date" id="poDateText">1-15 Oktober 2026</p>
+        <p>Pengambilan pesanan dilakukan menjelang hari-H Wisuda.</p>
+      </div>
+      <p class="note">Informasi final mengikuti pengumuman resmi panitia.</p>
+    </section>
+
+    <section class="section-pad controls" aria-label="Filter katalog">
+      <div class="section-heading compact">
+        <p class="eyebrow">Katalog Produk</p>
+        <h2>Temukan merchandise favoritmu</h2>
+      </div>
+
+      <div class="chip-scroll" id="categoryChips" role="tablist" aria-label="Filter kategori produk"></div>
+
+      <label class="search-wrap" for="searchInput">
+        <span aria-hidden="true">🔎</span>
+        <input id="searchInput" type="search" placeholder="Cari produk wisuda..." autocomplete="off" />
+      </label>
+    </section>
+
+    <section class="section-pad catalog-section" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Merchandise</p>
+          <h2 id="catalog-title">Product Catalog</h2>
+        </div>
+        <p id="resultCount" class="result-count">0 produk</p>
+      </div>
+      <div id="productGrid" class="product-grid" aria-live="polite"></div>
+      <p id="emptyState" class="empty-state" hidden>Produk belum ditemukan. Coba kata kunci atau kategori lain.</p>
+    </section>
+
+    <section class="section-pad bundles" aria-labelledby="bundle-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Bundle Idea</p>
+          <h2 id="bundle-title">Rekomendasi Paket</h2>
+        </div>
+      </div>
+      <div class="bundle-grid">
+        <article class="bundle-card">
+          <span class="bundle-tag">Wisudawan</span>
+          <h3>Paket Wisudawan</h3>
+          <p>Ringkas, personal, dan cocok untuk momen kelulusan.</p>
+          <ul>
+            <li>Selendang Wisuda</li>
+            <li>Sticker Pack</li>
+            <li>Limited Mugs</li>
+          </ul>
+          <button class="btn btn-gold bundle-btn" type="button" data-bundle="selendang-wisuda,sticker-pack,mug-limited">Lihat Isi Paket</button>
+        </article>
+        <article class="bundle-card">
+          <span class="bundle-tag">Keluarga</span>
+          <h3>Paket Keluarga</h3>
+          <p>Hadiah formal yang terasa berkesan untuk keluarga.</p>
+          <ul>
+            <li>Plakat Akrilik</li>
+            <li>Totebag Bunga</li>
+            <li>Limited Mugs</li>
+          </ul>
+          <button class="btn btn-gold bundle-btn" type="button" data-bundle="plakat-akrilik,totebag-bunga,mug-limited">Lihat Isi Paket</button>
+        </article>
+        <article class="bundle-card">
+          <span class="bundle-tag">Mahasiswa</span>
+          <h3>Paket Mahasiswa</h3>
+          <p>Campus pride yang santai, playful, dan wearable.</p>
+          <ul>
+            <li>T-shirt STANERS</li>
+            <li>Totebag Kucing</li>
+            <li>Sticker Vinyl</li>
+          </ul>
+          <button class="btn btn-gold bundle-btn" type="button" data-bundle="tshirt-staners,totebag-kucing,sticker-vinyl">Lihat Isi Paket</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad segments" aria-labelledby="segment-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Segmentasi</p>
+          <h2 id="segment-title">Untuk Siapa Katalog Ini?</h2>
+        </div>
+      </div>
+      <div class="segment-grid">
+        <article>
+          <span aria-hidden="true">🎓</span>
+          <h3>Wisudawan</h3>
+          <p>Untuk melengkapi momen kelulusan dan menyimpan kenangan kampus.</p>
+        </article>
+        <article>
+          <span aria-hidden="true">💐</span>
+          <h3>Orang Tua & Keluarga</h3>
+          <p>Untuk hadiah, dokumentasi, dan kenang-kenangan resmi keluarga.</p>
+        </article>
+        <article>
+          <span aria-hidden="true">✨</span>
+          <h3>Mahasiswa</h3>
+          <p>Untuk kamu yang ingin punya merchandise limited edition PKN STAN.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad order-flow" id="order-flow" aria-labelledby="order-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Pre-Order</p>
+          <h2 id="order-title">Cara Order</h2>
+        </div>
+      </div>
+      <ol class="steps">
+        <li><strong>Pilih produk favorit</strong><span>Lihat detail, spesifikasi, dan harga.</span></li>
+        <li><strong>Masukkan ke keranjang</strong><span>Atur jumlah pesanan sesuai kebutuhan.</span></li>
+        <li><strong>Kirim format pesanan ke admin</strong><span>Pesanan otomatis tersusun via WhatsApp.</span></li>
+        <li><strong>Lakukan pembayaran</strong><span>Transfer bank/e-wallet, detail menyusul dari admin.</span></li>
+        <li><strong>Ambil pesanan sesuai jadwal</strong><span>Jadwal pengambilan diumumkan melalui kanal resmi Wisuda PKN STAN 2026.</span></li>
+      </ol>
+      <div class="info-card">
+        <p><strong>Sistem:</strong> Pre-order</p>
+        <p><strong>Pembayaran:</strong> Transfer bank/e-wallet, detail menyusul dari admin.</p>
+        <p><strong>Pengambilan:</strong> Jadwal pengambilan akan diumumkan melalui kanal resmi Wisuda PKN STAN 2026.</p>
+      </div>
+    </section>
+
+    <section class="section-pad faq" aria-labelledby="faq-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-title">Pertanyaan Umum</h2>
+        </div>
+      </div>
+      <div class="faq-list" id="faqList">
+        <article class="faq-item">
+          <button type="button" aria-expanded="false">Apakah produk ready stock?<span>+</span></button>
+          <p>Untuk sementara katalog ini menggunakan sistem pre-order.</p>
+        </article>
+        <article class="faq-item">
+          <button type="button" aria-expanded="false">Kapan pesanan bisa diambil?<span>+</span></button>
+          <p>Jadwal pengambilan akan diumumkan melalui kanal resmi Wisuda PKN STAN 2026.</p>
+        </article>
+        <article class="faq-item">
+          <button type="button" aria-expanded="false">Apakah bisa pesan untuk orang tua/keluarga?<span>+</span></button>
+          <p>Bisa. Katalog ini ditujukan untuk wisudawan, keluarga, orang tua, dan mahasiswa.</p>
+        </article>
+        <article class="faq-item">
+          <button type="button" aria-expanded="false">Apakah desain bisa berubah?<span>+</span></button>
+          <p>Desain final mengikuti hasil produksi dan informasi resmi panitia.</p>
+        </article>
+        <article class="faq-item">
+          <button type="button" aria-expanded="false">Apakah harga sudah final?<span>+</span></button>
+          <p>Harga pada katalog ini merupakan harga sementara dan dapat disesuaikan mengikuti informasi resmi panitia.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section-pad">
+    <h2>Wisuda PKN STAN 2026 Merchandise</h2>
+    <p>Official catalog prototype</p>
+    <p>Instagram: <a href="https://www.instagram.com/wisudapknstan" target="_blank" rel="noreferrer">@wisudapknstan</a></p>
+    <p>WhatsApp Admin: <a id="footerWa" href="#" target="_blank" rel="noreferrer">6281234567890</a></p>
+    <small>Website ini merupakan prototype katalog digital dan dapat disesuaikan kembali.</small>
+  </footer>
+
+  <div class="mini-cart" id="miniCart" hidden>
+    <div>
+      <strong id="miniCartItems">0 item</strong>
+      <span id="miniCartTotal">Rp0</span>
+    </div>
+    <button class="btn btn-outline small cart-open-btn" type="button">Lihat Keranjang</button>
+    <a class="btn btn-primary small" id="miniWaBtn" href="#" target="_blank" rel="noreferrer">Order via WhatsApp</a>
+  </div>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-labelledby="cart-title">
+    <div class="drawer-handle" aria-hidden="true"></div>
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow">Keranjang</p>
+        <h2 id="cart-title">Pesananmu</h2>
+      </div>
+      <button class="icon-btn" id="closeCartBtn" type="button" aria-label="Tutup keranjang">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-summary">
+      <div><span>Total Item</span><strong id="drawerItemCount">0</strong></div>
+      <div><span>Total Harga</span><strong id="drawerTotal">Rp0</strong></div>
+    </div>
+    <div class="drawer-actions">
+      <button class="btn btn-outline" id="clearCartBtn" type="button">Kosongkan</button>
+      <a class="btn btn-primary" id="drawerWaBtn" href="#" target="_blank" rel="noreferrer">Order via WhatsApp</a>
+    </div>
+  </aside>
+
+  <section class="modal-sheet" id="productModal" aria-hidden="true" aria-labelledby="modalTitle" role="dialog">
+    <div class="drawer-handle" aria-hidden="true"></div>
+    <button class="icon-btn modal-close" id="closeModalBtn" type="button" aria-label="Tutup detail produk">×</button>
+    <div id="modalContent"></div>
+  </section>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
